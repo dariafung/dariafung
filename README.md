@@ -23,6 +23,10 @@ Built in 10 days with one teammate for the Meta Global AI Developer Hackathon. I
 
 Compares a student's résumé with real job postings, ranks skill gaps, and builds an action plan.
 
+<a href="https://careergps-web.braveocean-bda6ef4f.northcentralus.azurecontainerapps.io">
+  <img src="./assets/careergps.gif" width="480" alt="CareerGPS: match score, skill gaps, resources, a suggested action plan and destinations">
+</a>
+
 On this six-person course project with Microsoft, I worked on backend reliability, course and certification recommendations, and cost tracking for every AI agent call.
 
 [Live app](https://careergps-web.braveocean-bda6ef4f.northcentralus.azurecontainerapps.io) · FastAPI, Next.js, PostgreSQL, Microsoft Foundry, Azure
