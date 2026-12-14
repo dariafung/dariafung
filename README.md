@@ -31,6 +31,10 @@ On this six-person course project with Microsoft, I worked on backend reliabilit
 
 A papercraft sheep game about not knowing when to stop. Made with one teammate for GitHub Game Off 2026.
 
+<a href="https://blizzardfan.itch.io/sheepift">
+  <img src="./assets/sheepift.gif" width="480" alt="Sheepift: paper-craft sheep on a grassy field">
+</a>
+
 I designed and built level 2, where a flock becomes a farm operation with wool carts, cloning machines, milk bars, and a conveyor belt to the factory.
 
 [Play on itch.io](https://blizzardfan.itch.io/sheepift) · TypeScript, three.js, GLSL
